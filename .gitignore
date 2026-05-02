@@ -1,0 +1,24 @@
+# Environment variables (contains secrets)
+.env
+.env.example
+
+# IDE
+.idea/
+
+# Claude Code
+.claude/
+
+# Media files
+视频文件/
+音乐文件/
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
